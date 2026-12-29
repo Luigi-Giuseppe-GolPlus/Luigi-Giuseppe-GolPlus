@@ -23,6 +23,7 @@ Desenvolvo automações, integrações e aplicativos internos que reduzem trabal
 | Projeto | O que resolve | Tecnologias |
 |---|---|---|
 | **Base de Conhecimento** | Reúne procedimentos e treinamentos em um só lugar, com busca e acesso por setor | Power Apps, Power Automate, SharePoint |
+| **Atualização Financeira** (módulo do Portal BI) | Acompanha as contas do mês, prevê gastos e gera o relatório de pagamentos, com histórico de alterações | JavaScript, Node.js, Express |
 | **AtualizaCotas** | Lança valores de planilhas no sistema de gestão, conferindo cada item antes de gravar | Python, Selenium, pandas |
 
 <sub>Projetos internos, com código disponível apenas para a organização.</sub>
@@ -37,7 +38,7 @@ Desenvolvo automações, integrações e aplicativos internos que reduzem trabal
 
 **Mobile e ferramentas:** Flutter · Selenium · Git
 
-![Linguagens nos projetos em destaque: Power Fx e YAML 62%, JavaScript 18%, TypeScript 11%, Python 8%, Batch 1%](linguagens.svg)
+![Linguagens na Base de Conhecimento e no AtualizaCotas: Power Fx e YAML 62%, JavaScript 18%, TypeScript 11%, Python 8%, Batch 1%](linguagens.svg)
 
 ## Formação
 
